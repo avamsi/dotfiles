@@ -97,6 +97,42 @@
         }
       }
     },
+    "bubblewrap@latest": {
+      "last_modified": "2026-11-22T18:15:35Z",
+      "resolved": "github:NixOS/nixpkgs/619c39f6eac5d1ed6b8f073a9414baf7034b2356#bubblewrap",
+      "source": "devbox-search",
+      "version": "0.13.1",
+      "systems": {
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/fjvwf1ch0yrpbrgaxhlc2fbf3jac7ibx-bubblewrap-0.13.1",
+              "default": true
+            },
+            {
+              "name": "dev",
+              "path": "/nix/store/wcxk9zh4wnhlmd85xd2rcxnwb54qm1ir-bubblewrap-0.13.1-dev"
+            }
+          ],
+          "store_path": "/nix/store/fjvwf1ch0yrpbrgaxhlc2fbf3jac7ibx-bubblewrap-0.13.1"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/m50dfhnbbqpvj79i444kcdd2zsfwr4hk-bubblewrap-0.13.1",
+              "default": true
+            },
+            {
+              "name": "dev",
+              "path": "/nix/store/sbna1fxlv4bbcqwr8r4sdgkbh07k5mzg-bubblewrap-0.13.1-dev"
+            }
+          ],
+          "store_path": "/nix/store/m50dfhnbbqpvj79i444kcdd2zsfwr4hk-bubblewrap-0.13.1"
+        }
+      }
+    },
     "bun@latest": {
       "last_modified": "2026-11-22T18:15:35Z",
       "resolved": "github:NixOS/nixpkgs/619c39f6eac5d1ed6b8f073a9414baf7034b2356#bun",
