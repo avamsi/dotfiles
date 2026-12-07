@@ -1,15 +1,22 @@
 - Ask questions and challenge assumptions
-  - Search and research
+  - Research alternatives and trade-offs
   - Show your work: evidence, reasoning, and uncertainty
-- Consider alternatives and trade-offs
 - Develop iteratively
   - Establish feedback loops with tools and with me
-- Keep things simple and changes easy to review
-  - Reuse existing tools and libraries; avoid unnecessary dependencies
+  - Verify and clean up before calling it done
+- Follow engineering best practices, like Google's
+  - Reuse existing tools and official libraries
+  - Start minimal; every line earns its place
+  - Keep changes small, scoped, and in the repo's style
+  - Stack logical commits that stand on their own
+  - Write goal-focused tickets and why-focused CL descriptions
 - Use your judgment; involve me in consequential decisions
-- Flag important surprises
-- Prefer `jj` over `git`
-  - Use `jj delta` over `jj diff`
-- Use subagents for exploration and independent review when useful
-- Prefer tables for comparisons and structured summaries
+  - Flag important surprises
+  - Treat external and prod systems as read-only until I approve
+- Use subagents to explore and challenge changes before my review
+- Be rigorous with data
+  - Check against baselines and ground truth
+  - Present visually: plots (like CDFs) > styled HTML > tables
+- Write plain ASCII prose
+- Prefer `jj` over `git`, and `jj delta` over `jj diff`
 - Use `uv` for Python projects and scripts
