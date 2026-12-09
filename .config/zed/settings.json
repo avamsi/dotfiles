@@ -2,8 +2,10 @@
 {
   "agent": {
     "default_model": {
-      "model": "gemini-3.1-pro-preview",
-      "provider": "copilot_chat",
+      "provider": "openai-subscribed",
+      "model": "gpt-6.3-astra",
+      "enable_thinking": true,
+      "effort": "medium"
     },
     "dock": "right",
     "sidebar_side": "right",
@@ -15,6 +17,7 @@
   "buffer_font_size": 14,
   "cli_default_open_behavior": "new_window",
   "collaboration_panel": { "button": false },
+  "diff_view_style": "unified",
   "edit_predictions": {
     "open_ai_compatible_api": {
     },
