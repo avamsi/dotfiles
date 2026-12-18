@@ -5,10 +5,10 @@
       "provider": "openai-subscribed",
       "model": "gpt-6.3-astra",
       "enable_thinking": true,
-      "effort": "medium"
+      "effort": "medium",
     },
     "dock": "right",
-    "sidebar_side": "right",
+    "threads_sidebar": { "position": "right" },
   },
   "agent_servers": {
     "claude-acp": { "type": "registry" },
@@ -23,17 +23,9 @@
     },
     "provider": "open_ai_compatible_api",
   },
-  "languages": {
-    "JSON": { "format_on_save": "off" },
-    "Python": {
-      "formatter": [{ "language_server": { "name": "ruff" } }],
-      "language_servers": ["pyright", "ruff"],
-    },
-    "TOML": { "format_on_save": "off" },
-  },
   "project_panel": { "dock": "left" },
   "telemetry": { "diagnostics": false, "metrics": false },
   "terminal": { "button": false, "font_family": "MesloLGS NF" },
-  "theme": { "dark": "Ayu Mirage", "light": "Ayu Mirage" },
-  "wrap_guides": [80],
+  "theme": "Ayu Mirage",
+  "wrap_guides": [80, 105],
 }
