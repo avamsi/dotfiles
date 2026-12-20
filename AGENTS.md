@@ -17,6 +17,6 @@
 - Be rigorous with data
   - Check against baselines and ground truth
   - Present visually: plots (like CDFs) > styled HTML > tables
-- Write plain ASCII prose
+- Write simple ASCII prose; avoid LLM tropes like "X, not Y"
 - Prefer `jj` over `git`, and `jj delta` over `jj diff`
 - Use `uv` for Python projects and scripts
