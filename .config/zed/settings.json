@@ -8,7 +8,17 @@
       "effort": "medium",
     },
     "dock": "right",
+    "expand_terminal_card": false,
+    "sandbox_permissions": {
+      "network_hosts": ["raw.githubusercontent.com"],
+    },
     "threads_sidebar": { "position": "right" },
+    "tool_permissions": {
+      "tools": {
+        "fetch": { "default": "allow" },
+        "terminal": { "default": "allow" },
+      },
+    },
   },
   "agent_servers": {
     "claude-acp": { "type": "registry" },
